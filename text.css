@@ -1,0 +1,20 @@
+.header{
+    font-family: cursive
+}
+
+h1.title {
+    text-align: center;
+}
+
+h1.titleleft{
+    text-align: left;
+    position: relative;
+    top: -68px;
+    left: 10px
+}
+
+h1.titleright{
+    text-align: right;
+    position: relative;
+    top: -135px;
+}
